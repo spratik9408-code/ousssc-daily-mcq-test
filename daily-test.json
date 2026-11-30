@@ -1,6 +1,6 @@
 {
   "title": "OUSSC Daily Constable Practice Test",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "totalQuestions": 100,
   "durationMinutes": 120,
   "positiveMarks": 1,
@@ -9,280 +9,124 @@
   "passMark": 75,
   "questions": [
     {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 154: How many permanent members are there in the UN Security Council?",
+      "subject": "Computer Science",
+      "q": "Computer Science revision 121: an algorithm is best described as?",
       "opts": [
-        "Konark",
-        "Jaipur",
-        "Five",
-        "Kolkata"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Five."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 792: What is the star at the centre of our Solar System?",
-      "opts": [
-        "Hyderabad",
-        "Rajasthan",
-        "Bhubaneswar",
-        "Sun"
+        "A connectionless transport protocol",
+        "Stack",
+        "Source code into machine or target code",
+        "A finite sequence of steps to solve a problem"
       ],
       "a": 3,
-      "exp": "Correct answer: Sun."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 366: ‘ଧନୀ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ପାଣି",
-        "ଗଗନ",
-        "ମିତ୍ର",
-        "ଅନ୍ଧକାର"
-      ],
-      "a": 0,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 990 + 39.",
-      "opts": [
-        "1079",
-        "1024",
-        "1029",
-        "1039"
-      ],
-      "a": 2,
-      "exp": "990 + 39 = 1029."
-    },
-    {
-      "subject": "Reasoning",
-      "q": "Find the next number: 120, 131, 142, 153, 164, 175, 186, ?",
-      "opts": [
-        "192",
-        "217",
-        "207",
-        "197"
-      ],
-      "a": 3,
-      "exp": "The series increases by 11; next number is 197."
+      "exp": "Correct answer: A finite sequence of steps to solve a problem."
     },
     {
       "subject": "General Science",
-      "q": "General science revision 243: Which organ produces insulin?",
+      "q": "General science revision 66: Which part of the human brain controls balance?",
       "opts": [
-        "Oxygen",
-        "Glucose",
         "Kidney",
-        "Pancreas"
+        "Vitamin C",
+        "Sodium",
+        "Cerebellum"
       ],
       "a": 3,
-      "exp": "Correct answer: Pancreas."
+      "exp": "Correct answer: Cerebellum."
     },
     {
       "subject": "English Language",
-      "q": "English vocabulary practice 390: choose the antonym of 'increase'.",
+      "q": "English vocabulary practice 175: choose the synonym of 'permanent'.",
       "opts": [
-        "exclude",
+        "temporary",
+        "calm",
+        "defeat",
+        "contract"
+      ],
+      "a": 0,
+      "exp": "'temporary' is the correct synonym in this question."
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 192, 202, 212, 222, 232, ?",
+      "opts": [
+        "262",
+        "242",
+        "222",
+        "272"
+      ],
+      "a": 1,
+      "exp": "The series increases by 10; next number is 242."
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 60: choose the antonym of 'increase'.",
+      "opts": [
+        "rare",
         "decrease",
-        "stingy",
+        "contract",
         "reject"
       ],
       "a": 1,
       "exp": "'decrease' is the correct antonym in this question."
     },
     {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 238: the principle of least privilege means?",
+      "subject": "Reasoning",
+      "q": "Find the next number: 224, 229, 234, 239, ?",
       "opts": [
-        "A fixed-length digest",
-        "Sorted",
-        "Granting only the permissions necessary",
-        "16"
+        "224",
+        "214",
+        "254",
+        "244"
       ],
-      "a": 2,
-      "exp": "Correct answer: Granting only the permissions necessary."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 6398 × 6.",
-      "opts": [
-        "38398",
-        "38488",
-        "38388",
-        "38438"
-      ],
-      "a": 2,
-      "exp": "6398 × 6 = 38388."
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 344: What does USB stand for?",
-      "opts": [
-        "Uniform Resource Locator",
-        "Universal Serial Bus",
-        "Binary",
-        "Central Processing Unit"
-      ],
-      "a": 1,
-      "exp": "Correct answer: Universal Serial Bus."
-    },
-    {
-      "subject": "Physics",
-      "q": "A body of mass 7 kg accelerates at 11 m/s². Find the force.",
-      "opts": [
-        "127 N",
-        "87 N",
-        "77 N",
-        "102 N"
-      ],
-      "a": 2,
-      "exp": "F = m × a = 7 × 11 = 77 N."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 415: Which is the largest organ of the human body?",
-      "opts": [
-        "Nitrogen",
-        "Potassium",
-        "Skin",
-        "Oxygen"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Skin."
+      "a": 3,
+      "exp": "The series increases by 5; next number is 244."
     },
     {
       "subject": "English Language",
-      "q": "English vocabulary practice 136: choose the antonym of 'rapid'.",
+      "q": "English vocabulary practice 80: choose the antonym of 'vital'.",
       "opts": [
-        "reject",
+        "swift",
+        "calm",
         "opposite",
-        "modern",
-        "quiet"
+        "happy"
       ],
-      "a": 1,
+      "a": 2,
       "exp": "'opposite' is the correct antonym in this question."
     },
     {
-      "subject": "English Language",
-      "q": "English vocabulary practice 206: choose the antonym of 'victory'.",
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 751: What is the capital of India?",
       "opts": [
-        "contract",
-        "defeat",
-        "rare",
-        "swift"
+        "Odissi",
+        "Surat",
+        "Lucknow",
+        "New Delhi"
       ],
-      "a": 1,
-      "exp": "'defeat' is the correct antonym in this question."
+      "a": 3,
+      "exp": "Correct answer: New Delhi."
     },
     {
-      "subject": "English Language",
-      "q": "English vocabulary practice 145: choose the synonym of 'permanent'.",
+      "subject": "Quantitative Aptitude",
+      "q": "Evaluate: 194208 ÷ 28.",
       "opts": [
-        "contract",
-        "temporary",
-        "exclude",
-        "quiet"
+        "6956",
+        "6936",
+        "6931",
+        "6926"
       ],
       "a": 1,
-      "exp": "'temporary' is the correct synonym in this question."
+      "exp": "194208 ÷ 28 = 6936."
     },
     {
       "subject": "General Science",
-      "q": "General science revision 254: Deficiency of vitamin D in children causes which disease?",
+      "q": "General science revision 262: Which blood cells carry oxygen?",
       "opts": [
-        "Carbon dioxide",
-        "Nitrogen",
+        "Red blood cells",
         "Moon",
-        "Rickets"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Rickets."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 743: Which is the national bird of India?",
-      "opts": [
-        "Lok Sabha",
-        "Chilika Lake",
-        "Chennai",
-        "Indian peacock"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Indian peacock."
-    },
-    {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 144: in programming, a loop is used to?",
-      "opts": [
-        "1010",
-        "Authenticity and integrity",
-        "Repeat a set of instructions",
-        "A pair of mathematically related keys"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Repeat a set of instructions."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "What is the square of 60?",
-      "opts": [
-        "3590",
-        "3610",
-        "3605",
-        "3600"
-      ],
-      "a": 3,
-      "exp": "60² = 3600."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 9603 − 98.",
-      "opts": [
-        "9505",
-        "9555",
-        "9510",
-        "9485"
+        "Skin",
+        "Potassium"
       ],
       "a": 0,
-      "exp": "9603 − 98 = 9505."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Find 15% of 7465.",
-      "opts": [
-        "1129",
-        "1139",
-        "1119",
-        "1124"
-      ],
-      "a": 2,
-      "exp": "15% of 7465 = 1119."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 736: Which organisation is responsible for global public health?",
-      "opts": [
-        "Guwahati",
-        "Jupiter",
-        "World Health Organization",
-        "Pune"
-      ],
-      "a": 2,
-      "exp": "Correct answer: World Health Organization."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 145: Which gas makes up the largest share of dry air?",
-      "opts": [
-        "Pancreas",
-        "Chlorophyll",
-        "Chlorine",
-        "Nitrogen"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Nitrogen."
+      "exp": "Correct answer: Red blood cells."
     },
     {
       "subject": "General Knowledge",
@@ -297,628 +141,328 @@
       "exp": "Correct answer: Indian roller."
     },
     {
-      "subject": "Quantitative Aptitude",
-      "q": "Additional arithmetic practice 71: calculate 4287 + 41.",
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 580: What is the national song of India?",
       "opts": [
-        "4328",
-        "4348",
-        "4318",
-        "4308"
+        "Vande Mataram",
+        "Pune",
+        "Konark",
+        "Rajya Sabha"
       ],
       "a": 0,
-      "exp": "4287 + 41 = 4328."
+      "exp": "Correct answer: Vande Mataram."
+    },
+    {
+      "subject": "Physics",
+      "q": "A body of mass 40 kg accelerates at 18 m/s². Find the force.",
+      "opts": [
+        "720 N",
+        "730 N",
+        "695 N",
+        "710 N"
+      ],
+      "a": 0,
+      "exp": "F = m × a = 40 × 18 = 720 N."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 339: ‘ସ୍ୱାଧୀନ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ବିଷ",
+        "ଗଗନ",
+        "ଅନ୍ଧକାର",
+        "ପରାଧୀନ"
+      ],
+      "a": 3,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପରାଧୀନ।"
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 9527 + 72.",
+      "opts": [
+        "9699",
+        "9589",
+        "9604",
+        "9599"
+      ],
+      "a": 3,
+      "exp": "9527 + 72 = 9599."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 547: What is the SI unit of power?",
+      "opts": [
+        "Jupiter",
+        "Watt",
+        "New Delhi",
+        "Chennai"
+      ],
+      "a": 1,
+      "exp": "Correct answer: Watt."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 942: Which part of the Constitution contains Fundamental Rights?",
+      "opts": [
+        "Ganga",
+        "New Delhi",
+        "Part III",
+        "Hyderabad"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Part III."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 682: Who wrote the Indian national anthem?",
+      "opts": [
+        "Ranchi",
+        "Rabindranath Tagore",
+        "Jupiter",
+        "Patna"
+      ],
+      "a": 1,
+      "exp": "Correct answer: Rabindranath Tagore."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 174: ‘କଠିନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ଅନ୍ଧକାର",
+        "ପାଣି",
+        "ଶତ୍ରୁ",
+        "ଦୁଃଖ"
+      ],
+      "a": 1,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 327: choose the synonym of 'accept'.",
+      "opts": [
+        "depart",
+        "reject",
+        "modern",
+        "temporary"
+      ],
+      "a": 1,
+      "exp": "'reject' is the correct synonym in this question."
     },
     {
       "subject": "Reasoning",
-      "q": "Find the next number: 360, 380, 400, 420, 440, ?",
+      "q": "Find the next number: 271, 280, 289, 298, ?",
       "opts": [
-        "440",
-        "460",
-        "470",
-        "480"
+        "307",
+        "287",
+        "302",
+        "312"
       ],
-      "a": 1,
-      "exp": "The series increases by 20; next number is 460."
+      "a": 0,
+      "exp": "The series increases by 9; next number is 307."
     },
     {
       "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 209: ‘ଉଚ୍ଚ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 7: ‘ସତ୍ୟ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
       "opts": [
-        "ଅନ୍ଧକାର",
-        "ବିଷ",
-        "ଶତ୍ରୁ",
-        "ନୀଚ"
+        "ଗଗନ",
+        "ମିତ୍ର",
+        "ମିଥ୍ୟା",
+        "ଅନ୍ଧକାର"
+      ],
+      "a": 2,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ମିଥ୍ୟା।"
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 237: How many permanent members are there in the UN Security Council?",
+      "opts": [
+        "Kolkata",
+        "Lucknow",
+        "Five",
+        "Hyderabad"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Five."
+    },
+    {
+      "subject": "General Science",
+      "q": "Which disease is caused by deficiency of iodine?",
+      "opts": [
+        "Hydrogen",
+        "Mercury",
+        "Kidney",
+        "Goitre"
       ],
       "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ନୀଚ।"
+      "exp": "Correct answer: Goitre."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 312: In which year did the Paika Rebellion begin?",
+      "opts": [
+        "1817",
+        "New Delhi",
+        "Patna",
+        "Mars"
+      ],
+      "a": 0,
+      "exp": "Correct answer: 1817."
     },
     {
       "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 108: ‘ପୃଥିବୀ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 54: ‘କଠିନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
       "opts": [
-        "ସୁଖ",
-        "ଧରିତ୍ରୀ",
         "ଗଗନ",
+        "ଦୁଃଖ",
+        "ପାଣି",
         "ମିତ୍ର"
       ],
-      "a": 1,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଧରିତ୍ରୀ।"
+      "a": 2,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "Who wrote the Indian national anthem?",
+      "opts": [
+        "Jaipur",
+        "Rajya Sabha",
+        "Rabindranath Tagore",
+        "Lok Sabha"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Rabindranath Tagore."
     },
     {
       "subject": "Computer Science",
-      "q": "Computer Science revision 189: binary search requires the data to be?",
+      "q": "Computer Science revision 86: an operating system manages?",
       "opts": [
-        "Authenticity and integrity",
-        "A connectionless transport protocol",
-        "Sorted",
-        "Stack"
+        "16",
+        "Computer hardware and software resources",
+        "1010",
+        "A fixed-length digest"
       ],
-      "a": 2,
-      "exp": "Correct answer: Sorted."
+      "a": 1,
+      "exp": "Correct answer: Computer hardware and software resources."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 5993 × 31.",
+      "opts": [
+        "185783",
+        "185773",
+        "185683",
+        "185763"
+      ],
+      "a": 0,
+      "exp": "5993 × 31 = 185783."
     },
     {
       "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 112: ‘ବନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 472: ‘ବନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
       "opts": [
-        "ବିଷ",
-        "ସାଗର",
         "ଅରଣ୍ୟ",
-        "ସୁଖ"
+        "ମିତ୍ର",
+        "ପାଣି",
+        "ଗଗନ"
       ],
-      "a": 2,
+      "a": 0,
       "exp": "ଠିକ୍ ଉତ୍ତର: ଅରଣ୍ୟ।"
     },
     {
       "subject": "Physics",
-      "q": "A body of mass 48 kg accelerates at 4 m/s². Find the force.",
+      "q": "A vehicle travels at 2 m/s for 17 seconds. Find the distance.",
       "opts": [
-        "142 N",
-        "197 N",
-        "182 N",
-        "192 N"
+        "34 m",
+        "9 m",
+        "44 m",
+        "59 m"
       ],
-      "a": 3,
-      "exp": "F = m × a = 48 × 4 = 192 N."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 111: Which blood cells help fight infection?",
-      "opts": [
-        "Vitamin C",
-        "Chlorine",
-        "Glucose",
-        "White blood cells"
-      ],
-      "a": 3,
-      "exp": "Correct answer: White blood cells."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 390: Which disease is caused by Plasmodium?",
-      "opts": [
-        "Sodium",
-        "Carbon dioxide",
-        "Malaria",
-        "Heart"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Malaria."
+      "a": 0,
+      "exp": "Distance = speed × time = 2 × 17 = 34 m."
     },
     {
       "subject": "General Knowledge",
-      "q": "General knowledge revision 870: Which tax is levied on supply of goods and services in India?",
-      "opts": [
-        "Ganga",
-        "Kolkata",
-        "Goods and Services Tax",
-        "Mumbai"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Goods and Services Tax."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 101: ‘ପ୍ରବେଶ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ପ୍ରସ୍ଥାନ",
-        "ଅନ୍ଧକାର",
-        "ସାଗର",
-        "ସୁଖ"
-      ],
-      "a": 0,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପ୍ରସ୍ଥାନ।"
-    },
-    {
-      "subject": "Reasoning",
-      "q": "Find the next number: 403, 419, 435, 451, 467, ?",
-      "opts": [
-        "488",
-        "483",
-        "478",
-        "473"
-      ],
-      "a": 1,
-      "exp": "The series increases by 16; next number is 483."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 2700 + 8.",
-      "opts": [
-        "2713",
-        "2708",
-        "2608",
-        "2808"
-      ],
-      "a": 1,
-      "exp": "2700 + 8 = 2708."
-    },
-    {
-      "subject": "Physics",
-      "q": "Additional physics practice 15: a 39 kg body accelerates at 3 m/s². Find its force.",
-      "opts": [
-        "117 N",
-        "127 N",
-        "137 N",
-        "87 N"
-      ],
-      "a": 0,
-      "exp": "F = ma = 39 × 3 = 117 N."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 8730 + 11.",
-      "opts": [
-        "8731",
-        "8641",
-        "8736",
-        "8741"
-      ],
-      "a": 3,
-      "exp": "8730 + 11 = 8741."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 3784 × 86.",
-      "opts": [
-        "325524",
-        "325424",
-        "325444",
-        "325474"
-      ],
-      "a": 1,
-      "exp": "3784 × 86 = 325424."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 980: Which Indian state is famous for the Kaziranga National Park?",
+      "q": "General knowledge revision 154: How many permanent members are there in the UN Security Council?",
       "opts": [
         "Konark",
-        "Assam",
-        "Lucknow",
-        "Surat"
-      ],
-      "a": 1,
-      "exp": "Correct answer: Assam."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 737: Where is the headquarters of WHO?",
-      "opts": [
-        "New Delhi",
-        "Odissi",
-        "Geneva",
-        "Jupiter"
+        "Jaipur",
+        "Five",
+        "Kolkata"
       ],
       "a": 2,
-      "exp": "Correct answer: Geneva."
-    },
-    {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 48: a database primary key is used to?",
-      "opts": [
-        "A fixed-length digest",
-        "Uniquely identify a record",
-        "Authenticity and integrity",
-        "A connectionless transport protocol"
-      ],
-      "a": 1,
-      "exp": "Correct answer: Uniquely identify a record."
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 61: Which key is commonly used to refresh a webpage?",
-      "opts": [
-        "F5",
-        "Uniform Resource Locator",
-        "Router",
-        "Structured Query Language"
-      ],
-      "a": 0,
-      "exp": "Correct answer: F5."
+      "exp": "Correct answer: Five."
     },
     {
       "subject": "Quantitative Aptitude",
-      "q": "Calculate: 5585 − 50.",
+      "q": "Evaluate: 341764 ÷ 86.",
       "opts": [
-        "5635",
-        "5485",
-        "5535",
-        "5540"
-      ],
-      "a": 2,
-      "exp": "5585 − 50 = 5535."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 247: Which gas is a major greenhouse gas?",
-      "opts": [
-        "Carbon dioxide",
-        "Skin",
-        "Kidney",
-        "Sodium"
-      ],
-      "a": 0,
-      "exp": "Correct answer: Carbon dioxide."
-    },
-    {
-      "subject": "Reasoning",
-      "q": "If 31 is related to 6 by the same rule, what is the number related to 47?",
-      "opts": [
-        "22",
-        "42",
-        "17",
-        "12"
-      ],
-      "a": 0,
-      "exp": "Apply the same change (-25): 47 + (-25) = 22."
-    },
-    {
-      "subject": "English Language",
-      "q": "English vocabulary practice 491: choose the synonym of 'keen'.",
-      "opts": [
-        "stingy",
-        "eager",
-        "decrease",
-        "depart"
+        "4074",
+        "3974",
+        "4024",
+        "3874"
       ],
       "a": 1,
-      "exp": "'eager' is the correct synonym in this question."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 801: Which crop is known as a kharif crop?",
-      "opts": [
-        "Rice",
-        "Rajasthan",
-        "Patna",
-        "Lok Sabha"
-      ],
-      "a": 0,
-      "exp": "Correct answer: Rice."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 723: Where did the Jallianwala Bagh massacre take place?",
-      "opts": [
-        "Lok Sabha",
-        "Bhopal",
-        "Amritsar",
-        "Jaipur"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Amritsar."
+      "exp": "341764 ÷ 86 = 3974."
     },
     {
       "subject": "Computer Literacy",
-      "q": "Computer literacy revision 496: Which file extension is commonly used for a PDF document?",
+      "q": "Computer literacy revision 252: What does LAN stand for?",
       "opts": [
-        "Universal Serial Bus",
+        "Structured Query Language",
+        "Binary",
         "Local Area Network",
-        "Hypertext Transfer Protocol",
-        ".pdf"
-      ],
-      "a": 3,
-      "exp": "Correct answer: .pdf."
-    },
-    {
-      "subject": "Physics",
-      "q": "A body of mass 28 kg accelerates at 13 m/s². Find the force.",
-      "opts": [
-        "389 N",
-        "414 N",
-        "364 N",
-        "359 N"
+        "Hypertext Transfer Protocol"
       ],
       "a": 2,
-      "exp": "F = m × a = 28 × 13 = 364 N."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 135: ‘ଶୁଦ୍ଧ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ମିତ୍ର",
-        "ଅନ୍ଧକାର",
-        "ଗଗନ",
-        "ଅଶୁଦ୍ଧ"
-      ],
-      "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଅଶୁଦ୍ଧ।"
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 416: Which file extension is commonly used for a PDF document?",
-      "opts": [
-        "Universal Serial Bus",
-        "Database",
-        "Encryption",
-        ".pdf"
-      ],
-      "a": 3,
-      "exp": "Correct answer: .pdf."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 454: ‘କଠିନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ଅନ୍ଧକାର",
-        "ଦୁଃଖ",
-        "ପାଣି",
-        "ମିତ୍ର"
-      ],
-      "a": 2,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 563: Which is the largest freshwater lake in India?",
-      "opts": [
-        "Chilika Lake",
-        "Goa",
-        "Wular Lake",
-        "Hyderabad"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Wular Lake."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 278: ‘ଫୁଲ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ମିତ୍ର",
-        "ପୁଷ୍ପ",
-        "ଅନ୍ଧକାର",
-        "ସୁଖ"
-      ],
-      "a": 1,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପୁଷ୍ପ।"
-    },
-    {
-      "subject": "English Language",
-      "q": "English vocabulary practice 380: choose the antonym of 'vital'.",
-      "opts": [
-        "exclude",
-        "depart",
-        "reject",
-        "opposite"
-      ],
-      "a": 3,
-      "exp": "'opposite' is the correct antonym in this question."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 490: ‘ଆରମ୍ଭ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ପାଣି",
-        "ବିଷ",
-        "ମିତ୍ର",
-        "ଦୁଃଖ"
-      ],
-      "a": 0,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 186: Who was the first Prime Minister of India?",
-      "opts": [
-        "Jawaharlal Nehru",
-        "Kolkata",
-        "Jupiter",
-        "Bhubaneswar"
-      ],
-      "a": 0,
-      "exp": "Correct answer: Jawaharlal Nehru."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 777: Which article guarantees equality before law?",
-      "opts": [
-        "New Delhi",
-        "Article 14",
-        "Chennai",
-        "Pune"
-      ],
-      "a": 1,
-      "exp": "Correct answer: Article 14."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 50: ‘ଆରମ୍ଭ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ସାଗର",
-        "ମିତ୍ର",
-        "ଅନ୍ଧକାର",
-        "ପାଣି"
-      ],
-      "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 413: ‘ସାହସୀ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ଦୁଃଖ",
-        "ସୁଖ",
-        "ପାଣି",
-        "ଭୀରୁ"
-      ],
-      "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଭୀରୁ।"
-    },
-    {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 258: the principle of least privilege means?",
-      "opts": [
-        "Stack",
-        "1010",
-        "Granting only the permissions necessary",
-        "Repeat a set of instructions"
-      ],
-      "a": 2,
-      "exp": "Correct answer: Granting only the permissions necessary."
-    },
-    {
-      "subject": "Reasoning",
-      "q": "Find the next number: 20, 35, 50, 65, 80, 95, 110, 125, ?",
-      "opts": [
-        "170",
-        "160",
-        "140",
-        "150"
-      ],
-      "a": 2,
-      "exp": "The series increases by 15; next number is 140."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 429: Which form of energy is stored in a stretched spring?",
-      "opts": [
-        "Calcium",
-        "Elastic potential energy",
-        "Chlorophyll",
-        "Hydrogen"
-      ],
-      "a": 1,
-      "exp": "Correct answer: Elastic potential energy."
-    },
-    {
-      "subject": "General Science",
-      "q": "General science revision 315: Which is the largest organ of the human body?",
-      "opts": [
-        "Hydrogen",
-        "Nitrogen",
-        "Sodium",
-        "Skin"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Skin."
-    },
-    {
-      "subject": "Physics",
-      "q": "A vehicle travels at 57 m/s for 16 seconds. Find the distance.",
-      "opts": [
-        "917 m",
-        "912 m",
-        "922 m",
-        "862 m"
-      ],
-      "a": 1,
-      "exp": "Distance = speed × time = 57 × 16 = 912 m."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 109: ‘ଆକାଶ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ମିତ୍ର",
-        "ସୁଖ",
-        "ଗଗନ",
-        "ଶତ୍ରୁ"
-      ],
-      "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଶତ୍ରୁ।"
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 917: What is the capital of India?",
-      "opts": [
-        "New Delhi",
-        "Lucknow",
-        "Lok Sabha",
-        "Bhubaneswar"
-      ],
-      "a": 0,
-      "exp": "Correct answer: New Delhi."
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 125: Which memory retains data without power?",
-      "opts": [
-        "ROM",
-        "Local Area Network",
-        "Database",
-        "Uniform Resource Locator"
-      ],
-      "a": 0,
-      "exp": "Correct answer: ROM."
+      "exp": "Correct answer: Local Area Network."
     },
     {
       "subject": "Quantitative Aptitude",
-      "q": "Calculate: 5429 + 88.",
+      "q": "Calculate: 524 − 41.",
       "opts": [
-        "5512",
-        "5537",
-        "5517",
-        "5567"
+        "478",
+        "483",
+        "583",
+        "533"
       ],
-      "a": 2,
-      "exp": "5429 + 88 = 5517."
+      "a": 1,
+      "exp": "524 − 41 = 483."
     },
     {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 198: the principle of least privilege means?",
+      "subject": "General Science",
+      "q": "General science revision 175: What is the boiling point of water at sea level?",
       "opts": [
-        "Stack",
-        "Source code into machine or target code",
-        "Uniquely identify a record",
-        "Granting only the permissions necessary"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Granting only the permissions necessary."
-    },
-    {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 33: udp is generally described as?",
-      "opts": [
-        "Uniquely identify a record",
-        "A pair of mathematically related keys",
-        "A connectionless transport protocol",
-        "Authenticity and integrity"
+        "Iron",
+        "Vitamin C",
+        "100°C",
+        "Chlorine"
       ],
       "a": 2,
-      "exp": "Correct answer: A connectionless transport protocol."
+      "exp": "Correct answer: 100°C."
     },
     {
       "subject": "Quantitative Aptitude",
-      "q": "Calculate: 2970 + 6.",
+      "q": "Evaluate: 368811 ÷ 43.",
       "opts": [
-        "2876",
-        "2976",
-        "2966",
-        "2926"
+        "8567",
+        "8577",
+        "8582",
+        "8627"
       ],
       "a": 1,
-      "exp": "2970 + 6 = 2976."
+      "exp": "368811 ÷ 43 = 8577."
     },
     {
       "subject": "Reasoning",
-      "q": "Find the next number: 366, 377, 388, 399, 410, 421, 432, 443, ?",
+      "q": "Find the next number: 317, 322, 327, 332, 337, 342, 347, 352, ?",
       "opts": [
-        "444",
-        "454",
-        "464",
-        "474"
+        "337",
+        "377",
+        "357",
+        "367"
       ],
-      "a": 1,
-      "exp": "The series increases by 11; next number is 454."
+      "a": 2,
+      "exp": "The series increases by 5; next number is 357."
     },
     {
       "subject": "Quantitative Aptitude",
@@ -934,279 +478,735 @@
     },
     {
       "subject": "Computer Science",
-      "q": "Computer Science revision 46: an operating system manages?",
+      "q": "Computer Science revision 246: an operating system manages?",
       "opts": [
-        "Stack",
-        "Authenticity and integrity",
-        "A fixed-length digest",
-        "Computer hardware and software resources"
+        "Computer hardware and software resources",
+        "Sorted",
+        "Queue",
+        "Repeat a set of instructions"
       ],
-      "a": 3,
+      "a": 0,
       "exp": "Correct answer: Computer hardware and software resources."
     },
     {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 219: ‘ସ୍ୱାଧୀନ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ବିଷ",
-        "ପରାଧୀନ",
-        "ମିତ୍ର",
-        "ଶତ୍ରୁ"
-      ],
-      "a": 1,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ପରାଧୀନ।"
-    },
-    {
-      "subject": "Physics",
-      "q": "A vehicle travels at 32 m/s for 15 seconds. Find the distance.",
-      "opts": [
-        "490 m",
-        "485 m",
-        "475 m",
-        "480 m"
-      ],
-      "a": 3,
-      "exp": "Distance = speed × time = 32 × 15 = 480 m."
-    },
-    {
-      "subject": "Physics",
-      "q": "A body of mass 34 kg accelerates at 10 m/s². Find the force.",
-      "opts": [
-        "340 N",
-        "350 N",
-        "335 N",
-        "315 N"
-      ],
-      "a": 0,
-      "exp": "F = m × a = 34 × 10 = 340 N."
-    },
-    {
       "subject": "Computer Literacy",
-      "q": "Computer literacy revision 361: What does CPU stand for?",
+      "q": "Computer literacy revision 392: What does SQL stand for?",
       "opts": [
-        "Central Processing Unit",
-        "Random Access Memory",
+        "Structured Query Language",
+        "Universal Serial Bus",
         "Uniform Resource Locator",
-        "Universal Serial Bus"
+        "Encryption"
       ],
       "a": 0,
-      "exp": "Correct answer: Central Processing Unit."
-    },
-    {
-      "subject": "General Knowledge",
-      "q": "General knowledge revision 203: Which institution issues currency notes in India, except the one-rupee note?",
-      "opts": [
-        "Surat",
-        "New Delhi",
-        "Chilika Lake",
-        "Reserve Bank of India"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Reserve Bank of India."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Find 12% of 6622.",
-      "opts": [
-        "894",
-        "784",
-        "794",
-        "789"
-      ],
-      "a": 2,
-      "exp": "12% of 6622 = 794."
-    },
-    {
-      "subject": "Computer Science",
-      "q": "Computer Science revision 148: a database primary key is used to?",
-      "opts": [
-        "A fixed-length digest",
-        "Source code into machine or target code",
-        "Queue",
-        "Uniquely identify a record"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Uniquely identify a record."
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 339: What is a firewall used for?",
-      "opts": [
-        "Local Area Network",
-        "To monitor and control network traffic",
-        "Uniform Resource Locator",
-        "Central Processing Unit"
-      ],
-      "a": 1,
-      "exp": "Correct answer: To monitor and control network traffic."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 236: ‘ସମୁଦ୍ର’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ଆଲୋକ",
-        "ଅନ୍ଧକାର",
-        "ସାଗର",
-        "ଶତ୍ରୁ"
-      ],
-      "a": 2,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ସାଗର।"
-    },
-    {
-      "subject": "Reasoning",
-      "q": "If 29 is related to 6 by the same rule, what is the number related to 11?",
-      "opts": [
-        "-12",
-        "8",
-        "-17",
-        "-22"
-      ],
-      "a": 0,
-      "exp": "Apply the same change (-23): 11 + (-23) = -12."
-    },
-    {
-      "subject": "Reasoning",
-      "q": "If 46 is related to 10 by the same rule, what is the number related to 27?",
-      "opts": [
-        "1",
-        "-39",
-        "-9",
-        "21"
-      ],
-      "a": 2,
-      "exp": "Apply the same change (-36): 27 + (-36) = -9."
-    },
-    {
-      "subject": "Computer Literacy",
-      "q": "Computer literacy revision 463: Which software is used to create spreadsheets?",
-      "opts": [
-        "Hypertext Transfer Protocol",
-        "Database",
-        "Virtual Private Network",
-        "Microsoft Excel"
-      ],
-      "a": 3,
-      "exp": "Correct answer: Microsoft Excel."
-    },
-    {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 191: ‘ଚନ୍ଦ୍ର’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
-      "opts": [
-        "ସୁଖ",
-        "ବିଷ",
-        "ପାଣି",
-        "ଶତ୍ରୁ"
-      ],
-      "a": 3,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଶତ୍ରୁ।"
+      "exp": "Correct answer: Structured Query Language."
     },
     {
       "subject": "English Language",
-      "q": "English vocabulary practice 325: choose the synonym of 'permanent'.",
+      "q": "English vocabulary practice 148: choose the antonym of 'arrive'.",
       "opts": [
-        "defeat",
-        "temporary",
         "modern",
-        "exclude"
+        "temporary",
+        "depart",
+        "reject"
+      ],
+      "a": 2,
+      "exp": "'depart' is the correct antonym in this question."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 9579 + 31.",
+      "opts": [
+        "9620",
+        "9590",
+        "9610",
+        "9510"
+      ],
+      "a": 2,
+      "exp": "9579 + 31 = 9610."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Evaluate: 59712 ÷ 64.",
+      "opts": [
+        "913",
+        "933",
+        "938",
+        "883"
       ],
       "a": 1,
-      "exp": "'temporary' is the correct synonym in this question."
+      "exp": "59712 ÷ 64 = 933."
     },
     {
-      "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 273: ‘ଘର’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 340: Which desert is located in Rajasthan?",
       "opts": [
-        "ଶତ୍ରୁ",
-        "ପାଣି",
-        "ବିଷ",
-        "ଗଗନ"
+        "Thar Desert",
+        "Jaipur",
+        "Odissi",
+        "Kolkata"
       ],
       "a": 0,
-      "exp": "ଠିକ୍ ଉତ୍ତର: ଶତ୍ରୁ।"
+      "exp": "Correct answer: Thar Desert."
+    },
+    {
+      "subject": "Computer Literacy",
+      "q": "Computer literacy revision 236: What does VPN stand for?",
+      "opts": [
+        "Hypertext Transfer Protocol",
+        "Virtual Private Network",
+        "Router",
+        "Local Area Network"
+      ],
+      "a": 1,
+      "exp": "Correct answer: Virtual Private Network."
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 408: choose the antonym of 'tranquil'.",
+      "opts": [
+        "defeat",
+        "calm",
+        "simple",
+        "opposite"
+      ],
+      "a": 3,
+      "exp": "'opposite' is the correct antonym in this question."
+    },
+    {
+      "subject": "General Science",
+      "q": "General science revision 221: What is the pH of a neutral solution at 25°C?",
+      "opts": [
+        "Oxygen",
+        "7",
+        "Moon",
+        "Pancreas"
+      ],
+      "a": 1,
+      "exp": "Correct answer: 7."
     },
     {
       "subject": "Odia Language",
-      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 49: ‘ଉଚ୍ଚ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 264: ‘ସମ୍ମାନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
       "opts": [
+        "ଗଗନ",
         "ସୁଖ",
+        "ସାଗର",
+        "ପାଣି"
+      ],
+      "a": 3,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 426: choose the antonym of 'fragile'.",
+      "opts": [
+        "decrease",
+        "happy",
+        "opposite",
+        "quiet"
+      ],
+      "a": 2,
+      "exp": "'opposite' is the correct antonym in this question."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 876: Which gas is most abundant in Earth's atmosphere?",
+      "opts": [
+        "Nitrogen",
+        "Pune",
+        "Mumbai",
+        "Rajya Sabha"
+      ],
+      "a": 0,
+      "exp": "Correct answer: Nitrogen."
+    },
+    {
+      "subject": "Reasoning",
+      "q": "If 26 is related to 47 by the same rule, what is the number related to 34?",
+      "opts": [
+        "35",
+        "55",
+        "75",
+        "50"
+      ],
+      "a": 1,
+      "exp": "Apply the same change (21): 34 + (21) = 55."
+    },
+    {
+      "subject": "Computer Science",
+      "q": "Computer Science revision 214: a hash function maps input data to?",
+      "opts": [
+        "A finite sequence of steps to solve a problem",
+        "A fixed-length digest",
+        "16",
+        "Authenticity and integrity"
+      ],
+      "a": 1,
+      "exp": "Correct answer: A fixed-length digest."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 128: ‘ନୂତନ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ପାଣି",
+        "ଶତ୍ରୁ",
+        "ମିତ୍ର",
+        "ବିଷ"
+      ],
+      "a": 0,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 407: choose the synonym of 'scarce'.",
+      "opts": [
+        "depart",
+        "defeat",
+        "rare",
+        "calm"
+      ],
+      "a": 2,
+      "exp": "'rare' is the correct synonym in this question."
+    },
+    {
+      "subject": "Computer Science",
+      "q": "Computer Science revision 196: public-key cryptography uses?",
+      "opts": [
+        "A finite sequence of steps to solve a problem",
+        "A pair of mathematically related keys",
+        "Repeat a set of instructions",
+        "Queue"
+      ],
+      "a": 1,
+      "exp": "Correct answer: A pair of mathematically related keys."
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 220, 245, 270, 295, 320, ?",
+      "opts": [
+        "350",
+        "340",
+        "345",
+        "325"
+      ],
+      "a": 2,
+      "exp": "The series increases by 25; next number is 345."
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 324: choose the antonym of 'optimistic'.",
+      "opts": [
+        "happy",
+        "pessimistic",
+        "reject",
+        "calm"
+      ],
+      "a": 1,
+      "exp": "'pessimistic' is the correct antonym in this question."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Find 25% of 5450.",
+      "opts": [
+        "1262",
+        "1382",
+        "1362",
+        "1367"
+      ],
+      "a": 2,
+      "exp": "25% of 5450 = 1362."
+    },
+    {
+      "subject": "General Science",
+      "q": "General science revision 411: Which blood cells help fight infection?",
+      "opts": [
+        "Oxygen",
+        "White blood cells",
+        "Calcium",
+        "Sodium"
+      ],
+      "a": 1,
+      "exp": "Correct answer: White blood cells."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 809: Which Odisha ruler resisted the Mughals and is associated with the Paika Rebellion?",
+      "opts": [
+        "Mars",
+        "Patna",
+        "Rajya Sabha",
+        "Bakshi Jagabandhu"
+      ],
+      "a": 3,
+      "exp": "Correct answer: Bakshi Jagabandhu."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 1084 − 96.",
+      "opts": [
+        "993",
+        "988",
+        "1038",
+        "978"
+      ],
+      "a": 1,
+      "exp": "1084 − 96 = 988."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 84: ‘ଲାଭ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ପାଣି",
+        "ଗଗନ",
+        "ମିତ୍ର",
+        "ଆଲୋକ"
+      ],
+      "a": 0,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "Computer Science",
+      "q": "Computer Science revision 145: a compiler primarily translates?",
+      "opts": [
+        "A fixed-length digest",
+        "1010",
+        "Source code into machine or target code",
+        "A connectionless transport protocol"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Source code into machine or target code."
+    },
+    {
+      "subject": "Computer Literacy",
+      "q": "Computer literacy revision 473: What is an algorithm?",
+      "opts": [
+        "Operating System",
+        "Central Processing Unit",
+        "A finite sequence of steps to solve a problem",
+        "Firewall"
+      ],
+      "a": 2,
+      "exp": "Correct answer: A finite sequence of steps to solve a problem."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 679: Which lake in Odisha is famous for migratory birds?",
+      "opts": [
+        "Goa",
+        "Surat",
+        "Chilika Lake",
+        "Mars"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Chilika Lake."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 287: What does GDP stand for?",
+      "opts": [
+        "Gross Domestic Product",
+        "Rajya Sabha",
+        "Odissi",
+        "Mumbai"
+      ],
+      "a": 0,
+      "exp": "Correct answer: Gross Domestic Product."
+    },
+    {
+      "subject": "Physics",
+      "q": "A vehicle travels at 49 m/s for 15 seconds. Find the distance.",
+      "opts": [
+        "745 m",
+        "725 m",
+        "735 m",
+        "710 m"
+      ],
+      "a": 2,
+      "exp": "Distance = speed × time = 49 × 15 = 735 m."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 326: ‘ଧନୀ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
         "ଅନ୍ଧକାର",
+        "ବିଷ",
+        "ଗଗନ",
+        "ପାଣି"
+      ],
+      "a": 3,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 179, 198, 217, 236, 255, 274, 293, ?",
+      "opts": [
+        "332",
+        "317",
+        "307",
+        "312"
+      ],
+      "a": 3,
+      "exp": "The series increases by 19; next number is 312."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Additional arithmetic practice 11: calculate 3788 + 50.",
+      "opts": [
+        "3858",
+        "3838",
+        "3818",
+        "3828"
+      ],
+      "a": 1,
+      "exp": "3788 + 50 = 3838."
+    },
+    {
+      "subject": "Computer Literacy",
+      "q": "Computer literacy revision 450: Which device connects different networks?",
+      "opts": [
+        "Uniform Resource Locator",
+        "Binary",
+        "Router",
+        "Universal Serial Bus"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Router."
+    },
+    {
+      "subject": "General Science",
+      "q": "General science revision 476: What is the freezing point of water?",
+      "opts": [
+        "Heart",
+        "Calcium",
+        "Chlorine",
+        "0°C"
+      ],
+      "a": 3,
+      "exp": "Correct answer: 0°C."
+    },
+    {
+      "subject": "Computer Literacy",
+      "q": "Computer literacy revision 340: What is two-factor authentication?",
+      "opts": [
+        "Hypertext Transfer Protocol",
+        "Uniform Resource Locator",
+        "Router",
+        "A login method requiring two different forms of verification"
+      ],
+      "a": 3,
+      "exp": "Correct answer: A login method requiring two different forms of verification."
+    },
+    {
+      "subject": "Physics",
+      "q": "A vehicle travels at 57 m/s for 16 seconds. Find the distance.",
+      "opts": [
+        "917 m",
+        "912 m",
+        "922 m",
+        "862 m"
+      ],
+      "a": 1,
+      "exp": "Distance = speed × time = 57 × 16 = 912 m."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 8274 − 56.",
+      "opts": [
+        "8268",
+        "8168",
+        "8218",
+        "8118"
+      ],
+      "a": 2,
+      "exp": "8274 − 56 = 8218."
+    },
+    {
+      "subject": "General Knowledge",
+      "q": "General knowledge revision 358: Which house is called the House of the People?",
+      "opts": [
+        "Rajya Sabha",
+        "Ganga",
+        "Lok Sabha",
+        "Guwahati"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Lok Sabha."
+    },
+    {
+      "subject": "General Science",
+      "q": "General science revision 478: Which simple machine is used to lift a load with a wheel and rope?",
+      "opts": [
+        "Carbon dioxide",
+        "Pulley",
+        "Hydrogen",
+        "Glucose"
+      ],
+      "a": 1,
+      "exp": "Correct answer: Pulley."
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 171: choose the synonym of 'ancient'.",
+      "opts": [
+        "modern",
+        "quiet",
+        "rare",
+        "stingy"
+      ],
+      "a": 0,
+      "exp": "'modern' is the correct synonym in this question."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 289: ‘ଉଚ୍ଚ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ଶତ୍ରୁ",
+        "ଗଗନ",
         "ନୀଚ",
-        "ଗଗନ"
+        "ବିଷ"
       ],
       "a": 2,
       "exp": "ଠିକ୍ ଉତ୍ତର: ନୀଚ।"
     },
     {
-      "subject": "Reasoning",
-      "q": "If 26 is related to 36 by the same rule, what is the number related to 46?",
-      "opts": [
-        "56",
-        "36",
-        "51",
-        "26"
-      ],
-      "a": 0,
-      "exp": "Apply the same change (10): 46 + (10) = 56."
-    },
-    {
       "subject": "General Knowledge",
-      "q": "Which day is observed as India's Independence Day?",
+      "q": "General knowledge revision 390: Who founded the Indian National Congress?",
       "opts": [
-        "Ranchi",
-        "15 August",
-        "Lucknow",
-        "Ganga"
-      ],
-      "a": 1,
-      "exp": "Correct answer: 15 August."
-    },
-    {
-      "subject": "Quantitative Aptitude",
-      "q": "Calculate: 8320 − 87.",
-      "opts": [
-        "8233",
-        "8223",
-        "8253",
-        "8238"
+        "A. O. Hume",
+        "Jaipur",
+        "Guwahati",
+        "Chilika Lake"
       ],
       "a": 0,
-      "exp": "8320 − 87 = 8233."
+      "exp": "Correct answer: A. O. Hume."
     },
     {
       "subject": "General Science",
-      "q": "What is the chemical formula of common salt?",
+      "q": "Which gas is commonly used in fire extinguishers?",
       "opts": [
-        "Chlorine",
-        "NaCl",
-        "Iron",
-        "Potassium"
+        "Carbon dioxide",
+        "Oxygen",
+        "Skin",
+        "Nitrogen"
+      ],
+      "a": 0,
+      "exp": "Correct answer: Carbon dioxide."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 158: ‘ଫୁଲ’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ଦୁଃଖ",
+        "ପୁଷ୍ପ",
+        "ମିତ୍ର",
+        "ବିଷ"
       ],
       "a": 1,
-      "exp": "Correct answer: NaCl."
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପୁଷ୍ପ।"
+    },
+    {
+      "subject": "Computer Science",
+      "q": "Computer Science revision 186: an operating system manages?",
+      "opts": [
+        "Computer hardware and software resources",
+        "Authenticity and integrity",
+        "Source code into machine or target code",
+        "A fixed-length digest"
+      ],
+      "a": 0,
+      "exp": "Correct answer: Computer hardware and software resources."
     },
     {
       "subject": "Computer Literacy",
-      "q": "Computer literacy revision 374: How many bits are in one byte?",
+      "q": "Computer literacy revision 79: What is social engineering?",
       "opts": [
-        "Eight",
-        "Virtual Private Network",
-        "Random Access Memory",
-        "Hypertext Transfer Protocol"
+        "Hypertext Transfer Protocol",
+        "Structured Query Language",
+        "Manipulating people to disclose information or perform actions",
+        "Central Processing Unit"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Manipulating people to disclose information or perform actions."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Additional arithmetic practice 59: calculate 4132 + 85.",
+      "opts": [
+        "4217",
+        "4207",
+        "4237",
+        "4187"
       ],
       "a": 0,
-      "exp": "Correct answer: Eight."
+      "exp": "4132 + 85 = 4217."
+    },
+    {
+      "subject": "General Science",
+      "q": "General science revision 368: Which acid is present in the stomach?",
+      "opts": [
+        "Calcium",
+        "Hydrochloric acid",
+        "Heart",
+        "Vitamin C"
+      ],
+      "a": 1,
+      "exp": "Correct answer: Hydrochloric acid."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 3469 × 3.",
+      "opts": [
+        "10407",
+        "10307",
+        "10357",
+        "10417"
+      ],
+      "a": 0,
+      "exp": "3469 × 3 = 10407."
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 184, 202, 220, 238, ?",
+      "opts": [
+        "276",
+        "256",
+        "286",
+        "246"
+      ],
+      "a": 1,
+      "exp": "The series increases by 18; next number is 256."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 252: ‘ଶାନ୍ତି’ର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ଅନ୍ଧକାର",
+        "ପାଣି",
+        "ଦୁଃଖ",
+        "ବିଷ"
+      ],
+      "a": 1,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପାଣି।"
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 350, 371, 392, 413, 434, 455, ?",
+      "opts": [
+        "466",
+        "476",
+        "456",
+        "486"
+      ],
+      "a": 1,
+      "exp": "The series increases by 21; next number is 476."
+    },
+    {
+      "subject": "Physics",
+      "q": "A vehicle travels at 44 m/s for 14 seconds. Find the distance.",
+      "opts": [
+        "626 m",
+        "606 m",
+        "616 m",
+        "611 m"
+      ],
+      "a": 2,
+      "exp": "Distance = speed × time = 44 × 14 = 616 m."
     },
     {
       "subject": "General Knowledge",
-      "q": "General knowledge revision 535: Which institution issues currency notes in India, except the one-rupee note?",
+      "q": "General knowledge revision 525: Who is the constitutional head of an Indian state?",
       "opts": [
-        "Reserve Bank of India",
-        "Jaipur",
-        "Chilika Lake",
-        "Odissi"
+        "Jupiter",
+        "New Delhi",
+        "Governor",
+        "Pune"
+      ],
+      "a": 2,
+      "exp": "Correct answer: Governor."
+    },
+    {
+      "subject": "Physics",
+      "q": "A body of mass 18 kg accelerates at 5 m/s². Find the force.",
+      "opts": [
+        "85 N",
+        "115 N",
+        "95 N",
+        "90 N"
+      ],
+      "a": 3,
+      "exp": "F = m × a = 18 × 5 = 90 N."
+    },
+    {
+      "subject": "Physics",
+      "q": "Additional physics practice 15: a 39 kg body accelerates at 3 m/s². Find its force.",
+      "opts": [
+        "117 N",
+        "127 N",
+        "137 N",
+        "87 N"
       ],
       "a": 0,
-      "exp": "Correct answer: Reserve Bank of India."
+      "exp": "F = ma = 39 × 3 = 117 N."
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 3630 − 63.",
+      "opts": [
+        "3667",
+        "3517",
+        "3567",
+        "3572"
+      ],
+      "a": 2,
+      "exp": "3630 − 63 = 3567."
+    },
+    {
+      "subject": "English Language",
+      "q": "English vocabulary practice 467: choose the synonym of 'scarce'.",
+      "opts": [
+        "happy",
+        "reject",
+        "modern",
+        "rare"
+      ],
+      "a": 3,
+      "exp": "'rare' is the correct synonym in this question."
+    },
+    {
+      "subject": "Odia Language",
+      "q": "ଓଡ଼ିଆ ଶବ୍ଦ ଅଭ୍ୟାସ 419: ‘ସ୍ୱାଧୀନ’ର ବିପରୀତାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?",
+      "opts": [
+        "ଦୁଃଖ",
+        "ଶତ୍ରୁ",
+        "ପରାଧୀନ",
+        "ସାଗର"
+      ],
+      "a": 2,
+      "exp": "ଠିକ୍ ଉତ୍ତର: ପରାଧୀନ।"
+    },
+    {
+      "subject": "Quantitative Aptitude",
+      "q": "Calculate: 4494 × 53.",
+      "opts": [
+        "238182",
+        "238172",
+        "238187",
+        "238177"
+      ],
+      "a": 0,
+      "exp": "4494 × 53 = 238182."
+    },
+    {
+      "subject": "Reasoning",
+      "q": "Find the next number: 366, 377, 388, 399, 410, 421, 432, 443, ?",
+      "opts": [
+        "444",
+        "454",
+        "464",
+        "474"
+      ],
+      "a": 1,
+      "exp": "The series increases by 11; next number is 454."
     }
   ]
 }
